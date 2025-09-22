@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Repaso Parcial II · Inicio</title>
+
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="stylesheet" href="/bootstrap/css/bootstrap.min.css">
+  <link rel="stylesheet" href="/icons/bootstrap-icons.css">
+
+  <style>
+    body{ background:#0f172a; color:#e2e8f0; }
+    .navbar{ backdrop-filter:saturate(180%) blur(8px); }
+    .card{ border:0; border-radius:1rem; overflow:hidden; }
+    .card .card-header{ background:linear-gradient(135deg,#16a34a,#0ea5e9); color:#fff; }
+    a, .btn-link{ text-decoration:none; }
+    .page{ padding-top:5rem; padding-bottom:3rem; }
+    .text-secondary{ color:#94a3b8!important; }
+  </style>
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark bg-opacity-75 fixed-top border-bottom border-secondary">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="/"><i class="bi bi-box-seam"></i> Repaso II</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMain">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div id="navMain" class="collapse navbar-collapse">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a href="/marcas" class="nav-link"><i class="bi bi-tags"></i> Marcas</a></li>
+          <li class="nav-item"><a href="/productos" class="nav-link"><i class="bi bi-bag"></i> Productos</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="page">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-12 text-center mb-2">
+          <h1 class="display-6"><i class="bi bi-stars"></i> Bienvenido</h1>
+        </div>
+
+        <div class="col-md-6">
+          <div class="card h-100 shadow-lg">
+            <div class="card-header"><i class="bi bi-tags"></i> Marcas</div>
+            <div class="card-body">
+              <p class="text-secondary">Administra las marcas disponibles para los productos.</p>
+              <a class="btn btn-success" href="/marcas"><i class="bi bi-arrow-right"></i> Ir a Marcas</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6">
+          <div class="card h-100 shadow-lg">
+            <div class="card-header"><i class="bi bi-bag"></i> Productos</div>
+            <div class="card-body">
+              <p class="text-secondary">Crea, edita y elimina productos con su marca asociada.</p>
+              <a class="btn btn-info" href="/productos"><i class="bi bi-arrow-right"></i> Ir a Productos</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <footer class="mt-5 small text-center text-secondary">
+        Hecho con Kinverly Lopez <i class="bi bi-heart-fill text-danger"></i>
+      </footer>
+    </div>
+  </main>
+
+  <script src="/bootstrap/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
